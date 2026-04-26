@@ -1,0 +1,7 @@
+flask → API
+pandas → data handling
+numpy → backend for pandas/sklearn
+scikit-learn → ML model + scaler
+joblib → save/load model
+openpyxl → Excel file reading
+matplotlib → graphs in notebook
